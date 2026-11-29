@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.1",
+  "suite": "openbgpd-bilateral",
+  "environment": "lab",
+  "date": null,
+  "assessor": null,
+  "repository_revision": null,
+  "topology_revision": null,
+  "guest_versions": {
+    "a": null,
+    "b": null
+  },
+  "fixture_sha256": {
+    "a": null,
+    "b": null
+  },
+  "observation_deadlines": null,
+  "results": [
+    {
+      "id": "BIL-01",
+      "title": "Isolation gate",
+      "expected": "Both guests disconnected from external networks; no default route or forwarding; restricted PF",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-02",
+      "title": "Syntax",
+      "expected": "bgpd -n succeeds for both fixtures",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-03",
+      "title": "IPv4 sessions",
+      "expected": "A and B each report IPv4 session Established",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-04",
+      "title": "IPv6 sessions",
+      "expected": "A and B each report IPv6 session Established",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-05",
+      "title": "IPv4 routes",
+      "expected": "A accepts 198.51.100.128/25 via 192.0.2.12 AS64513; B accepts 198.51.100.0/25 via 192.0.2.11 AS64512",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-06",
+      "title": "IPv6 routes",
+      "expected": "A accepts 2001:db8:200::/48 via B IPv6 peer AS64513; B accepts 2001:db8:100::/48 via A IPv6 peer AS64512",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-07",
+      "title": "Export",
+      "expected": "Each peer advertises only its own exact prefix for each family",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-08",
+      "title": "Withdrawal",
+      "expected": "Removing each network statement in turn withdraws that prefix while other family remains established",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-09",
+      "title": "Restoration",
+      "expected": "Restoring original validated fixture restores expected routes",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-10",
+      "title": "Session recovery",
+      "expected": "Stopping one daemon removes its remote routes after convergence; restarting restores sessions and routes",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "BIL-11",
+      "title": "Cleanup",
+      "expected": "Both daemons stopped and disposable fabric disconnected or destroyed",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    }
+  ],
+  "conformance_claim": false
+}
