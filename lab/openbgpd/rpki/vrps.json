@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "vrps": [
+    {
+      "prefix": "198.51.100.0/25",
+      "maxLength": 25,
+      "asn": 64512
+    },
+    {
+      "prefix": "2001:db8:100::/48",
+      "maxLength": 48,
+      "asn": 64512
+    },
+    {
+      "prefix": "198.51.100.128/25",
+      "maxLength": 25,
+      "asn": 64514
+    },
+    {
+      "prefix": "2001:db8:200::/48",
+      "maxLength": 48,
+      "asn": 64514
+    }
+  ],
+  "expected": {
+    "a": "Valid",
+    "b": "Invalid",
+    "c": "NotFound"
+  }
+}
