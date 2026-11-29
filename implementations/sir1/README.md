@@ -58,6 +58,8 @@ Publish sanitized findings and reusable configurations; exclude credentials, par
 
 ## Related documents
 
+- [Physical reference architecture v0.1](physical-reference-v0.1.md)
+
 - [Specification](../../specification/v0.1.md)
 - [Profiles](../../profiles/README.md)
 - [Reference architecture](../../architecture/reference-v0.1.md)
