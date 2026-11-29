@@ -1,0 +1,102 @@
+{
+  "schema_version": "0.1",
+  "suite": "openbgpd-filtering",
+  "environment": "lab",
+  "revision": null,
+  "date": null,
+  "versions": null,
+  "fixture_hashes": null,
+  "results": [
+    {
+      "id": "FLT-01",
+      "title": "Baseline",
+      "expected": "Authorized routes accepted in both families",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-02",
+      "title": "Unauthorized prefix",
+      "expected": "Unlisted synthetic prefix rejected",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-03",
+      "title": "More specific",
+      "expected": "Unauthorized subnet of authorized prefix rejected",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-04",
+      "title": "Default route",
+      "expected": "Default rejected in both families",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-05",
+      "title": "Wrong origin",
+      "expected": "Authorized prefix with wrong origin rejected",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-06",
+      "title": "Wrong first AS",
+      "expected": "Update rejected or session closed according to implementation",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-07",
+      "title": "Excess prefixes",
+      "expected": "Configured prefix limit enforced; count semantics documented",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-08",
+      "title": "No unintended transit",
+      "expected": "A does not export B routes to C or C routes to B",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-09",
+      "title": "Recovery",
+      "expected": "Original policy and authorized routes restored",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "FLT-10",
+      "title": "Cleanup",
+      "expected": "Test announcements withdrawn and fabric destroyed",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not executed"
+    }
+  ],
+  "conformance_claim": false
+}
