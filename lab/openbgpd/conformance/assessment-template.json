@@ -1,0 +1,300 @@
+{
+  "schema_version": "0.1",
+  "environment": "lab",
+  "specification_version": "0.1",
+  "source_revision": null,
+  "profile": null,
+  "assessor": null,
+  "date": null,
+  "topology_revision": null,
+  "software_versions": [],
+  "fixture_hashes": [],
+  "conformance_claim": false,
+  "results": [
+    {
+      "requirement": "ARCH-01",
+      "candidate_evidence": "BIL-01, RS-LAB-01",
+      "remaining_review": "Physical Ethernet and management access isolation test",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "ARCH-02",
+      "candidate_evidence": "BIL-03–06, RS-LAB-02–03",
+      "remaining_review": "Document MTU, addresses and ports; verify actual MTU",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "ARCH-03",
+      "candidate_evidence": "BIL-01, RS-LAB-01",
+      "remaining_review": "Dependency audit and independent operation demonstration",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "ARCH-04",
+      "candidate_evidence": "—",
+      "remaining_review": "Inter-site responsibility and failure domains if offered",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "ARCH-05",
+      "candidate_evidence": "—",
+      "remaining_review": "Single-switch disclosure if applicable",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "PEER-01",
+      "candidate_evidence": "—",
+      "remaining_review": "Actual participant and resource authorization records",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "PEER-02",
+      "candidate_evidence": "BIL-03–10, RS-LAB-08",
+      "remaining_review": "Optional participation policy and bilateral independence",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "PEER-03",
+      "candidate_evidence": "—",
+      "remaining_review": "Published criteria and equivalent treatment records",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "PEER-04",
+      "candidate_evidence": "BIL-01",
+      "remaining_review": "Actual port protection, ARP/ND, DHCP and gateway isolation",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "PEER-05",
+      "candidate_evidence": "BIL-07, FLT-01–05",
+      "remaining_review": "Actual participant authorization and sampled announcements",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-01",
+      "candidate_evidence": "RS-LAB-03, RS-LAB-06",
+      "remaining_review": "Full RFC 7947 behavior review and forwarding evidence",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-02",
+      "candidate_evidence": "RS-LAB-04; FLT-06–07 (bilateral precursor)",
+      "remaining_review": "Actual RS first-AS and per-participant prefix-limit tests",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-03",
+      "candidate_evidence": "ROV-01–07",
+      "remaining_review": "Cryptographic validation, live freshness and failure harness",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-04",
+      "candidate_evidence": "RS-LAB-04, ROV-04",
+      "remaining_review": "Verified routing data provenance and automation or justification",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-05",
+      "candidate_evidence": "RS-LAB-05",
+      "remaining_review": "Document communities and participant controls; test supported controls",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "RS-06",
+      "candidate_evidence": "RS-LAB-07",
+      "remaining_review": "Independent failure domains or justified SHOULD deviation and disclosure",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "OPS-01",
+      "candidate_evidence": "—",
+      "remaining_review": "Contacts, incident and rollback records",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "OPS-02",
+      "candidate_evidence": "Monitoring acceptance",
+      "remaining_review": "Exporter, live validator, fabric telemetry and alert delivery",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "OPS-03",
+      "candidate_evidence": "BIL-01, RS-LAB-01",
+      "remaining_review": "Authentication, audit, access and MFA or justification",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "OPS-04",
+      "candidate_evidence": "BIL-09, FLT-09",
+      "remaining_review": "Protected backup and actual restore test",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "OPS-05",
+      "candidate_evidence": "—",
+      "remaining_review": "Published claims matched to actual evidence",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "NANO-01",
+      "candidate_evidence": "—",
+      "remaining_review": "Single-switch disclosure if used",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "NANO-02",
+      "candidate_evidence": "BIL-03–10",
+      "remaining_review": "Record optional RS decision and apply all RS requirements if offered",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "NANO-03",
+      "candidate_evidence": "Monitoring acceptance",
+      "remaining_review": "Recovery and all applicable OPS evidence",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "MICRO-01",
+      "candidate_evidence": "RS-LAB-08",
+      "remaining_review": "Two independently hosted route servers; optional participation",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "MICRO-02",
+      "candidate_evidence": "—",
+      "remaining_review": "Fabric redundancy or justified deviation and disclosure",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "MICRO-03",
+      "candidate_evidence": "RS-LAB-07, Monitoring acceptance",
+      "remaining_review": "Independent monitoring and actual two-server failover",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "REG-01",
+      "candidate_evidence": "—",
+      "remaining_review": "Redundant switching paths, failure domains and attachment disclosure",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "REG-02",
+      "candidate_evidence": "—",
+      "remaining_review": "Two independently hosted route servers",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "REG-03",
+      "candidate_evidence": "RS-LAB-07",
+      "remaining_review": "Switch and RS failure with degraded capacity evidence",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    },
+    {
+      "requirement": "REG-04",
+      "candidate_evidence": "Monitoring acceptance",
+      "remaining_review": "Management and alert availability during fabric failure or justification",
+      "status": "NOT_TESTED",
+      "observations": [],
+      "evidence": [],
+      "reason": "Not assessed"
+    }
+  ],
+  "unnumbered_obligations": {
+    "status": "NOT_TESTED",
+    "evidence": []
+  },
+  "should_deviations": [],
+  "test_run_references": []
+}
