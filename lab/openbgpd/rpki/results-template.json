@@ -1,0 +1,73 @@
+{
+  "suite": "openbgpd-rov",
+  "schema_version": "0.1",
+  "environment": "lab",
+  "revision": null,
+  "results": [
+    {
+      "id": "ROV-01",
+      "expected": "Valid A IPv4/IPv6 accepted and exported",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-02",
+      "expected": "Invalid B IPv4/IPv6 rejected despite prefix authorization",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-03",
+      "expected": "NotFound C IPv4/IPv6 accepted only under existing authorization",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-04",
+      "expected": "Valid but unauthorized prefix rejected",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-05",
+      "expected": "VRP change triggers revalidation and withdrawal",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-06",
+      "expected": "Missing or stale data triggers documented fail-closed operational gate",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-07",
+      "expected": "Restoration requires fresh validated data and explicit recovery",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    },
+    {
+      "id": "ROV-08",
+      "expected": "Cleanup and isolation verified",
+      "status": "NOT_TESTED",
+      "evidence": [],
+      "observations": [],
+      "reason": "Not executed"
+    }
+  ],
+  "conformance_claim": false
+}
