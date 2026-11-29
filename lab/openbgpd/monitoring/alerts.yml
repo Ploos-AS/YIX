@@ -1,0 +1,33 @@
+groups:
+  - name: yix-reference
+    rules:
+      - alert: YIXExporterUnavailable
+        expr: up{job="yix"} == 0
+        for: 2m
+        labels:
+          severity: warning
+      - alert: YIXCollectionFailed
+        expr: (up{job="yix"} == 1) unless on(job,instance) (yix_collection_success{job="yix"} == 1)
+        for: 2m
+        labels:
+          severity: warning
+      - alert: YIXPeerNotEstablished
+        expr: (yix_peer_expected == 1) unless on(exchange,router,peer,afi) (yix_bgp_session_up == 1)
+        for: 2m
+        labels:
+          severity: warning
+      - alert: YIXPrefixLimitNear
+        expr: yix_bgp_prefix_limit_count / (yix_bgp_prefix_limit > 0) >= 0.8
+        for: 2m
+        labels:
+          severity: warning
+      - alert: YIXRPKIDataUnavailable
+        expr: (yix_rpki_expected == 1) unless on(exchange,router) (yix_rpki_data_available == 1)
+        for: 2m
+        labels:
+          severity: critical
+      - alert: YIXRPKIDataStaleOrUnknown
+        expr: (yix_rpki_expected == 1) unless on(exchange,router) (((time() - yix_rpki_data_timestamp_seconds) >= 0) and ((time() - yix_rpki_data_timestamp_seconds) <= yix_rpki_max_age_seconds))
+        for: 1m
+        labels:
+          severity: critical
